@@ -1,4 +1,34 @@
+# 👨‍💻 Hey, I'm a Cybersecurity Student!
 
+<!-- Animated typing introduction -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Ethical+Hacking+Learner;Aspiring+Security+Analyst;Learning+%7C+Building+%7C+Securing" alt="Typing SVG" />
+
+</div>
+
+---
+
+<img align="right" alt="Cybersecurity Coding" width="350" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" />
+
+### 🧑‍💻 About Me
+
+- 🎓 3rd Year B.Tech Student
+- 🔐 Passionate about Cybersecurity & Ethical Hacking
+- 🌐 Interested in Network Security and Penetration Testing
+- 🛠️ Learning tools like Wireshark and Kali Linux
+- 🚀 Building practical cybersecurity skills through hands-on projects
+- 🎯 Currently looking for Cybersecurity Internship opportunities
+- 📚 Believe in learning something new every day
+
+**My Goal:** To become a skilled cybersecurity professional and help make the digital world safer.
+
+---
+
+
+---
+
+</div>
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryansinhrajput20@gmail.com) 
 
@@ -13,3 +43,36 @@
 [![](https://komarev.com/ghpvc/?username=aryansinh-dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+### 🎯 Current Focus
+
+- Learning Ethical Hacking
+- Understanding TCP/IP and Network Protocols
+- Exploring Vulnerability Assessment
+- Practicing Linux and Python
+- Working on Cybersecurity Projects
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+<div align="center">
+
+### 💭 Developer Quote
+
+*"The quieter you become, the more you can hear."*
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00F7FF&style=flat" />
+
+**Thanks for visiting my profile! Let's learn, build and secure together.** 🔐
